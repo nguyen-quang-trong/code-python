@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="179" viewBox="0 0 512 179">
+  <rect width="512" height="179" fill="#ffffff"/>
+  <g font-family="monospace" font-size="16" font-weight="bold" fill="#000000"
+     text-anchor="middle" dominant-baseline="middle">
+
+    <!-- Nhóm 1: hình tam giác với đường ngang dài -->
+    <text x="58" y="35">*</text>
+    <text x="58" y="51">*</text>
+    <text x="75" y="51">*</text>
+    <text x="58" y="70">*</text>
+    <text x="75" y="70">*</text>
+    <text x="92" y="70">*</text>
+    <text x="8"   y="87">*</text>
+    <text x="25"  y="87">*</text>
+    <text x="42"  y="87">*</text>
+    <text x="58"  y="87">*</text>
+    <text x="75"  y="87">*</text>
+    <text x="92"  y="87">*</text>
+    <text x="108" y="87">*</text>
+    <text x="8"  y="104">*</text>
+    <text x="25" y="104">*</text>
+    <text x="42" y="104">*</text>
+    <text x="8"  y="122">*</text>
+    <text x="25" y="122">*</text>
+    <text x="8"  y="140">*</text>
+
+    <!-- Nhóm 2: biến thể có đường ngang và chấm đuôi -->
+    <text x="205" y="35">*</text>
+    <text x="205" y="51">*</text>
+    <text x="222" y="51">*</text>
+    <text x="205" y="70">*</text>
+    <text x="238" y="70">*</text>
+    <text x="155" y="87">*</text>
+    <text x="172" y="87">*</text>
+    <text x="188" y="87">*</text>
+    <text x="205" y="87">*</text>
+    <text x="222" y="87">*</text>
+    <text x="238" y="87">*</text>
+    <text x="255" y="87">*</text>
+    <text x="155" y="104">*</text>
+    <text x="188" y="104">*</text>
+    <text x="155" y="122">*</text>
+    <text x="172" y="122">*</text>
+    <text x="155" y="140">*</text>
+
+    <!-- Nhóm 3: nét chéo đi xuống bên trái -->
+    <text x="338" y="35">*</text>
+    <text x="355" y="35">*</text>
+    <text x="372" y="35">*</text>
+    <text x="389" y="35">*</text>
+    <text x="338" y="51">*</text>
+    <text x="355" y="51">*</text>
+    <text x="372" y="51">*</text>
+    <text x="338" y="70">*</text>
+    <text x="355" y="70">*</text>
+    <text x="338" y="87">*</text>
+    <text x="322" y="104">*</text>
+    <text x="338" y="104">*</text>
+    <text x="305" y="122">*</text>
+    <text x="322" y="122">*</text>
+    <text x="338" y="122">*</text>
+    <text x="288" y="140">*</text>
+    <text x="305" y="140">*</text>
+    <text x="322" y="140">*</text>
+    <text x="338" y="140">*</text>
+
+    <!-- Nhóm 4: cột dọc với nét chéo và chân ngang -->
+    <text x="455" y="35">*</text>
+    <text x="472" y="35">*</text>
+    <text x="489" y="35">*</text>
+    <text x="506" y="35">*</text>
+    <text x="455" y="51">*</text>
+    <text x="489" y="51">*</text>
+    <text x="455" y="70">*</text>
+    <text x="472" y="70">*</text>
+    <text x="455" y="87">*</text>
+    <text x="438" y="104">*</text>
+    <text x="455" y="104">*</text>
+    <text x="422" y="122">*</text>
+    <text x="455" y="122">*</text>
+    <text x="405" y="140">*</text>
+    <text x="422" y="140">*</text>
+    <text x="438" y="140">*</text>
+    <text x="455" y="140">*</text>
+  </g>
+</svg>
