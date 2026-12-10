@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="100" viewBox="0 0 900 100">
+  <rect width="100%" height="100%" fill="white"/>
+  <g fill="#111" font-family="serif">
+    <text x="12" y="58" font-size="28">Nhập x, n. Tính</text>
+    <text x="230" y="58" font-size="28" font-style="italic">S</text>
+    <text x="249" y="64" font-size="18">(x, n)</text>
+    <text x="318" y="58" font-size="28">=</text>
+    <text x="350" y="58" font-size="28" font-style="italic">x</text>
+    <text x="382" y="58" font-size="28">+</text>
+
+    <!-- x³ / 3! -->
+    <text x="427" y="42" font-size="25" font-style="italic">x</text>
+    <text x="442" y="27" font-size="16">3</text>
+    <line x1="418" y1="50" x2="468" y2="50" stroke="#111" stroke-width="1.5"/>
+    <text x="429" y="77" font-size="22">3!</text>
+
+    <text x="482" y="58" font-size="28">+</text>
+
+    <!-- x⁵ / 5! -->
+    <text x="530" y="42" font-size="25" font-style="italic">x</text>
+    <text x="545" y="27" font-size="16">5</text>
+    <line x1="521" y1="50" x2="571" y2="50" stroke="#111" stroke-width="1.5"/>
+    <text x="532" y="77" font-size="22">5!</text>
+
+    <text x="587" y="58" font-size="28">+ … +</text>
+
+    <!-- x^(2n+1) / (2n+1)! -->
+    <text x="690" y="42" font-size="25" font-style="italic">x</text>
+    <text x="705" y="27" font-size="15" font-style="italic">2n+1</text>
+    <line x1="680" y1="50" x2="762" y2="50" stroke="#111" stroke-width="1.5"/>
+    <text x="681" y="77" font-size="20">(2n + 1)!</text>
+  </g>
+</svg>
